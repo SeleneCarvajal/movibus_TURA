@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460726577304",
+    "project_id": "movibusauth",
+    "storage_bucket": "movibusauth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460726577304:android:d21e03f66d78a6fe3b48ed",
+        "android_client_info": {
+          "package_name": "com.example.movibus_tura"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJ7b0P1_DNHb01LXK-lu9WrFDzsyLaEWg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
